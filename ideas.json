@@ -4493,5 +4493,587 @@
   ],
   "why": "A built in reveal keeps the series moving and gives viewers a reason to follow for test day.",
   "id": "2026-11-23-road-to-the-test-mock-test"
+ },
+ {
+  "id": "2026-11-30-what-my-new-life-cost-me",
+  "title": "My new life cost me my old one. Here's what I got back.",
+  "source": "tiktok",
+  "pillar": "Who I am now",
+  "signal": "'Your new life will cost you your old one' montages are breaking out: @kayenaatt hit 82K views (3.3x her median) on 19 November with a life moments montage, and @softdayswithcharlotte's identity text over b-roll did 145.8K (10.3x).",
+  "sourceLink": "https://www.tiktok.com/@kayenaatt/video/7709979361168002327",
+  "score": 76,
+  "scoreParts": {
+   "trend": 8,
+   "fit": 10,
+   "ease": 7,
+   "money": 4
+  },
+  "why": "Pure identity content in a format that's working right now, and it lets her old camera roll do the heavy lifting.",
+  "format": "POV text over b-roll montage",
+  "platforms": "TikTok, Reel",
+  "series": "Becoming Me",
+  "length": "15 to 25 seconds",
+  "hook": "My new life cost me my old one. I'd pay it again, but let me show you the receipt.",
+  "hooks": [
+   "Things I gave up to become a mum of three, and what I got instead.",
+   "Nobody tells you motherhood costs you a version of yourself.",
+   "Old me vs the life I swapped her for."
+  ],
+  "beats": [
+   {
+    "t": "0-3s",
+    "text": "Close up of her face to camera, hook on screen, slow song starts."
+   },
+   {
+    "t": "3-9s",
+    "text": "Quick old clips: nights out, holidays, lie ins (camera roll)."
+   },
+   {
+    "t": "9-16s",
+    "text": "Matching now clips: pram walk at sunrise, baby's face, older kids' hands in hers, salon shift."
+   },
+   {
+    "t": "16-22s",
+    "text": "Her in the mirror now, a small smile, final line on screen."
+   }
+  ],
+  "onscreen": "It cost me: lie ins, spontaneity, the old me. It gave me: this.",
+  "caption": "I miss her sometimes. But I really like who's here now.\n\n#matrescence #mumlife #ukmum #motherhoodunplugged #whoiamnow",
+  "variations": [
+   "Version for Tim: what becoming a dad of three cost him (couple video).",
+   "Carousel: 5 old photos, 5 new ones, one line each."
+  ],
+  "money": [
+   "Low direct money, strong for follows and saves",
+   "Later: UGC reels for lifestyle brands in this style"
+  ],
+  "needs": "Old photos and clips from her camera roll. Older children shown from behind or as hands only.",
+  "status": "new",
+  "createdAt": "2026-11-30T09:00:00Z",
+  "runId": "2026-11-30"
+ },
+ {
+  "id": "2026-11-30-not-buying-into-miserable-mum-culture",
+  "title": "I'm not buying into miserable mum culture",
+  "source": "tiktok",
+  "pillar": "Who I am now",
+  "signal": "@schnta26 got 360.4K views (23.6x her median) on 24 November with 'I refuse to buy into miserable mum culture', and @mstvanessa's 'the fear of being a miserable mum' talking head did 55.3K (5x).",
+  "sourceLink": "https://www.tiktok.com/@schnta26/video/7711540101133667598",
+  "score": 80,
+  "scoreParts": {
+   "trend": 9,
+   "fit": 9,
+   "ease": 9,
+   "money": 4
+  },
+  "why": "A bold, positive take on mum identity that invites debate in the comments, and it's a 15 minute film.",
+  "format": "Talking head",
+  "platforms": "TikTok, Reel",
+  "series": "",
+  "length": "30 to 45 seconds",
+  "hook": "Sorry, but I'm not doing the miserable mum thing.",
+  "hooks": [
+   "Unpopular opinion: you can have three kids and still like your life.",
+   "I refuse to make being a mum my personality's sad bit.",
+   "Why I won't be a martyr mum, even with three."
+  ],
+  "beats": [
+   {
+    "t": "0-3s",
+    "text": "Straight to camera, coffee in hand, hook."
+   },
+   {
+    "t": "3-15s",
+    "text": "What miserable mum culture looks like online and why it got to her at first."
+   },
+   {
+    "t": "15-30s",
+    "text": "What she does instead: pram walks, Pilates, salon days, laughing with Tim."
+   },
+   {
+    "t": "30-40s",
+    "text": "It's hard AND she likes her life. Ask: which side are you on?"
+   }
+  ],
+  "onscreen": "I refuse to buy into miserable mum culture",
+  "caption": "It's hard. It's also the best bit. Both can be true.\n\n#mumlife #ukmum #motherhood #happymum #mumofthree",
+  "variations": [
+   "Stitch with a 'mum life is ruined' clip and answer kindly.",
+   "'Things that make me a happy mum' quick list."
+  ],
+  "money": [
+   "Wellbeing brand UGC",
+   "Amazon storefront: the little things that make her day"
+  ],
+  "needs": "Tripod and natural light. Keep it kind, never punching down at struggling mums.",
+  "status": "new",
+  "createdAt": "2026-11-30T09:00:00Z",
+  "runId": "2026-11-30"
+ },
+ {
+  "id": "2026-11-30-doing-it-for-me-christmas-market-alone",
+  "title": "Doing It For Me: an hour at the Christmas market on my own",
+  "source": "own",
+  "pillar": "Who I am now",
+  "signal": "Her shortlisted 'contact nap self care' shows she leans to just-for-me content, and Christmas markets are open across Kent now. 'First time doing X just for me' is a breakout format in this space.",
+  "sourceLink": "",
+  "score": 75,
+  "scoreParts": {
+   "trend": 7,
+   "fit": 10,
+   "ease": 7,
+   "money": 5
+  },
+  "why": "Builds the Doing It For Me series with a seasonal, cosy mini vlog she can film this week.",
+  "format": "Mini vlog",
+  "platforms": "TikTok, Reel",
+  "series": "Doing It For Me",
+  "length": "30 to 45 seconds",
+  "hook": "First time I've been to a Christmas market on my own since having kids. Come with me.",
+  "hooks": [
+   "One hour, no pram, no snacks to hand out. Just me.",
+   "I left Tim with all three and went to a Christmas market alone.",
+   "What I did with my first solo hour of Christmas."
+  ],
+  "beats": [
+   {
+    "t": "0-4s",
+    "text": "Walking in under the lights, hook as voiceover."
+   },
+   {
+    "t": "4-12s",
+    "text": "Mulled wine or hot chocolate in hand, browsing stalls slowly."
+   },
+   {
+    "t": "12-22s",
+    "text": "Buys one small thing for herself, shows it to camera."
+   },
+   {
+    "t": "22-35s",
+    "text": "Sitting on a bench, honest bit: how strange and lovely it felt."
+   },
+   {
+    "t": "35-40s",
+    "text": "Walking back to the car park, plates out of shot."
+   }
+  ],
+  "onscreen": "Doing It For Me: one hour, just me",
+  "caption": "Didn't realise how much I needed an hour of just me until I had it.\n\n#doingitforme #christmasmarket #ukmum #mumofthree #metime",
+  "variations": [
+   "Same idea for a solo coffee and a book in January.",
+   "Ask followers: what's the one thing you'd do with an hour alone?"
+  ],
+  "money": [
+   "Awin: winter coat, boots and accessories she's wearing",
+   "Later: local business collabs"
+  ],
+  "needs": "Tim on kid duty for an hour. Don't name the exact market if it gives away where she lives; town level is fine.",
+  "status": "new",
+  "createdAt": "2026-11-30T09:00:00Z",
+  "runId": "2026-11-30"
+ },
+ {
+  "id": "2026-11-30-postpartum-diaries-month-8",
+  "title": "Postpartum Diaries: eight months in",
+  "source": "instagram",
+  "pillar": "Postpartum, honestly",
+  "signal": "Month 7 is published, so month 8 is due in the first week of December. Monthly postpartum check-ins are outlier gold: @saundersfamilylife's '4 months postpartum' reel did 384.3K views (60x median) and '10 months pp I feel worse than freshly pp' got 36.4K (29.8x).",
+  "sourceLink": "https://www.instagram.com/reel/DfiQWYNgjnC",
+  "score": 80,
+  "scoreParts": {
+   "trend": 8,
+   "fit": 10,
+   "ease": 9,
+   "money": 4
+  },
+  "why": "Her running series and her published episode, so returning viewers expect the next one.",
+  "format": "Diary check-in",
+  "platforms": "TikTok, Reel",
+  "series": "Postpartum Diaries",
+  "length": "45 to 60 seconds",
+  "hook": "Eight months postpartum. Nobody warned me about this bit.",
+  "hooks": [
+   "Eight months in and here's what's actually going on.",
+   "Month eight: better, worse, or just different?",
+   "The honest eight month update, body, head and sleep."
+  ],
+  "beats": [
+   {
+    "t": "0-3s",
+    "text": "Baby on her hip in soft light, hook."
+   },
+   {
+    "t": "3-15s",
+    "text": "Body: how strong she feels, Pilates progress, energy. No numbers."
+   },
+   {
+    "t": "15-30s",
+    "text": "Head: the December wobble, what's helping."
+   },
+   {
+    "t": "30-45s",
+    "text": "Sleep and her and Tim, one honest line each."
+   },
+   {
+    "t": "45-55s",
+    "text": "One thing she's proud of this month. See you at month nine."
+   }
+  ],
+  "onscreen": "Postpartum Diaries: month 8",
+  "caption": "Month eight. Some days I feel like me, some days I don't, and I'm learning that's alright.\n\nIf any of this feels like you, please talk to your GP or health visitor, or the PANDAS Foundation. You're not on your own.\n\n#postpartumdiaries #postpartum #ukmum #8monthspostpartum #mumofthree",
+  "variations": [
+   "Text only reel version of the same update over pram walk b-roll.",
+   "Comments Q and A: 'what do you want to know about month eight?'"
+  ],
+  "money": [
+   "Postpartum and wellbeing brand UGC",
+   "Activewear via Awin for the Pilates shots"
+  ],
+  "needs": "Baby can show face. Strength and how she feels only, never weight or sizes. Signpost line kept in the caption.",
+  "status": "new",
+  "createdAt": "2026-11-30T09:00:00Z",
+  "runId": "2026-11-30"
+ },
+ {
+  "id": "2026-11-30-dance-if-eight-months-postpartum",
+  "title": "Dance if you're eight months postpartum and still...",
+  "source": "tiktok",
+  "pillar": "Postpartum, honestly",
+  "signal": "UK creator @jen_motherhoodandmore got 171.1K views (29.3x median) with a 9 second 'dance if you're still struggling with...' postpartum text reel on 18 November.",
+  "sourceLink": "https://www.tiktok.com/@jen_motherhoodandmore/video/7709594220738120982",
+  "score": 72,
+  "scoreParts": {
+   "trend": 8,
+   "fit": 8,
+   "ease": 10,
+   "money": 2
+  },
+  "why": "Funny, honest postpartum in under ten seconds. Very easy to film and very shareable.",
+  "format": "POV text over b-roll",
+  "platforms": "TikTok, Reel",
+  "series": "Postpartum Diaries",
+  "length": "7 to 12 seconds",
+  "hook": "Dance if you're eight months postpartum and still can't sneeze without crossing your legs.",
+  "hooks": [
+   "Dance if you're eight months postpartum and your hair is still coming out in the shower.",
+   "Dance if you're eight months postpartum and you still have a 'feeding top' in rotation.",
+   "Dance if your body is strong again but your brain is still on 2 per cent."
+  ],
+  "beats": [
+   {
+    "t": "0-2s",
+    "text": "Baby in arms, bobbing to a trending sound, text appears."
+   },
+   {
+    "t": "2-7s",
+    "text": "Little dance with baby, deadpan face."
+   },
+   {
+    "t": "7-10s",
+    "text": "Ends with a shrug and a laugh."
+   }
+  ],
+  "onscreen": "Dance if you're 8 months postpartum and still...",
+  "caption": "Just me? Thought not. Tell me yours below.\n\n#postpartum #ukmum #mumsoftiktok #postpartumhonestly #mumlife",
+  "variations": [
+   "Make it a mini series with a different 'and still...' each week.",
+   "Tim version: dance if your partner is eight months postpartum and..."
+  ],
+  "money": [
+   "Low direct money, strong for reach"
+  ],
+  "needs": "A trending sound on the day. Baby can show face. Keep it light, no medical details.",
+  "status": "new",
+  "createdAt": "2026-11-30T09:00:00Z",
+  "runId": "2026-11-30"
+ },
+ {
+  "id": "2026-11-30-salon-shift-grwm-what-work-did-for-my-head",
+  "title": "GRWM for my salon shift: what going back to work did for my head",
+  "source": "tiktok",
+  "pillar": "Real life",
+  "signal": "Chatty GRWM monologues from UK mum creators are outperforming: Grace Beverley's postpartum GRWM did 329.2K views (6.1x her median) in November. Her salon days are a ready made GRWM slot every Thursday and Saturday.",
+  "sourceLink": "https://www.tiktok.com/@gracebeverley/video/7706619520345050390",
+  "score": 80,
+  "scoreParts": {
+   "trend": 7,
+   "fit": 9,
+   "ease": 9,
+   "money": 7
+  },
+  "why": "Identity as a working mum in a GRWM wrapper, filmed on a day she's already getting ready.",
+  "format": "GRWM chat",
+  "platforms": "TikTok, Reel",
+  "series": "",
+  "length": "45 to 60 seconds",
+  "hook": "Get ready with me for work, and let me tell you what two days in the salon did for my head.",
+  "hooks": [
+   "Going back to work after baby three was the best thing for me. Here's why.",
+   "The two days a week I get to be Lucie, not just mum.",
+   "GRWM: I was scared to go back to work. I needn't have been."
+  ],
+  "beats": [
+   {
+    "t": "0-4s",
+    "text": "Bare face at the mirror, hook."
+   },
+   {
+    "t": "4-20s",
+    "text": "Skin and base while explaining how she felt before going back."
+   },
+   {
+    "t": "20-40s",
+    "text": "Hair and eyes: what she loves about being at work, adult chat, being good at something."
+   },
+   {
+    "t": "40-55s",
+    "text": "Finished look, coat on, 'right, see you later', one line on mum guilt and letting it go."
+   }
+  ],
+  "onscreen": "GRWM: what going back to work did for my head",
+  "caption": "Two days a week I get to be good at something that isn't nappies. I didn't know how much I needed that.\n\n#grwm #workingmum #ukmum #hairstylist #mumofthree",
+  "variations": [
+   "Salon Saturday sequel: what clients say when they find out I have three kids.",
+   "Work outfit week: what I wear for a shift on my feet."
+  ],
+  "money": [
+   "Amazon storefront: her makeup bag",
+   "Awin: Boots beauty picks",
+   "UGC for beauty and haircare brands"
+  ],
+  "needs": "Film at home before work. Don't film clients or show the salon's name without permission.",
+  "status": "new",
+  "createdAt": "2026-11-30T09:00:00Z",
+  "runId": "2026-11-30"
+ },
+ {
+  "id": "2026-11-30-mums-in-december-vs-tim-in-december",
+  "title": "Mums in December vs Tim in December",
+  "source": "instagram",
+  "pillar": "Real life",
+  "signal": "@_natalieperkins_'s 'Mums in December' vs dads comparison hit 825.3K views (6.8x median), and @emilyandjord's 'December starts next week' mum panic did 304K (9.5x). YouGov found 62% of mums find Christmas stressful vs 44% of dads.",
+  "sourceLink": "https://www.instagram.com/reel/DfWfv5XoRnf",
+  "score": 73,
+  "scoreParts": {
+   "trend": 9,
+   "fit": 8,
+   "ease": 8,
+   "money": 3
+  },
+  "why": "Proven comedy format, a fun couple video with Tim, and perfect timing for 1 December.",
+  "format": "POV skit",
+  "platforms": "TikTok, Reel",
+  "series": "",
+  "length": "10 to 20 seconds",
+  "hook": "Mums on 1 December vs Tim on 1 December.",
+  "hooks": [
+   "Me in December: 47 tabs open in my head. Tim in December:",
+   "It's 1 December. Here's how it's going in our house.",
+   "POV: you're the mum in December."
+  ],
+  "beats": [
+   {
+    "t": "0-2s",
+    "text": "Lucie at the kitchen side with a mug, 'Mums in December' on screen."
+   },
+   {
+    "t": "2-9s",
+    "text": "Text pops up fast around her: teacher gifts, elf, Christmas jumper day, nativity costume, presents, food shop."
+   },
+   {
+    "t": "9-12s",
+    "text": "Hard cut to Tim on the sofa: 'Dads in December'."
+   },
+   {
+    "t": "12-15s",
+    "text": "Tim: 'Is it Christmas soon?' Lucie's deadpan stare."
+   }
+  ],
+  "onscreen": "Mums in December: / Tim in December:",
+  "caption": "He's lovely. He just doesn't know about the elf.\n\n#mumsindecember #mentalload #ukmum #mumlife #christmas",
+  "variations": [
+   "Swap it: Tim does the list one year and she's on the sofa.",
+   "Mums on Christmas Eve vs everyone else."
+  ],
+  "money": [
+   "Low direct money, strong for reach and shares"
+  ],
+  "needs": "Tim on camera for one shot. Kids out of shot.",
+  "status": "new",
+  "createdAt": "2026-11-30T09:00:00Z",
+  "runId": "2026-11-30"
+ },
+ {
+  "id": "2026-11-30-the-9pm-hour-thats-mine",
+  "title": "The 9pm hour that's just mine",
+  "source": "own",
+  "pillar": "Real life",
+  "signal": "Evening 'after bedtime' vlogs keep tagging as #eveningvlog in the outliers (@schnta26's text reel used it and hit 360.4K). Her shortlisted contact nap self care idea shows she likes quiet, just-for-me moments.",
+  "sourceLink": "",
+  "score": 79,
+  "scoreParts": {
+   "trend": 6,
+   "fit": 9,
+   "ease": 9,
+   "money": 8
+  },
+  "why": "Cosy, easy, everyday content with natural product moments for skincare, pyjamas and candles.",
+  "format": "Mini vlog",
+  "platforms": "TikTok, Reel",
+  "series": "Doing It For Me",
+  "length": "30 to 45 seconds",
+  "hook": "Everyone's asleep. This is the only hour of the day that's mine.",
+  "hooks": [
+   "What I do with my one hour after bedtime.",
+   "9pm: the house is quiet and I'm finally just me.",
+   "My evening reset, mum of three edition."
+  ],
+  "beats": [
+   {
+    "t": "0-3s",
+    "text": "Lights low, kettle on, hook as voiceover."
+   },
+   {
+    "t": "3-12s",
+    "text": "Skincare at the mirror, quick and real."
+   },
+   {
+    "t": "12-22s",
+    "text": "Pyjamas, candle, blanket on the sofa."
+   },
+   {
+    "t": "22-35s",
+    "text": "Tea and a book or phone, one honest line about why this hour matters."
+   }
+  ],
+  "onscreen": "The 9pm hour that's just mine",
+  "caption": "Not glamorous, but it's mine. What's your hour?\n\n#eveningroutine #metime #ukmum #mumofthree #doingitforme",
+  "variations": [
+   "Version with Tim: our hour after bedtime.",
+   "'The 6am hour' if the baby wakes early."
+  ],
+  "money": [
+   "Amazon storefront: skincare, pyjamas, candle",
+   "Awin: Boots and John Lewis",
+   "Gifted or #ad if any product is sent"
+  ],
+  "needs": "Low light kit is fine with the 14 Pro Max night mode. Label any gifted product.",
+  "status": "new",
+  "createdAt": "2026-11-30T09:00:00Z",
+  "runId": "2026-11-30"
+ },
+ {
+  "id": "2026-11-30-new-town-diaries-no-family-nearby",
+  "title": "New Town Diaries: when other mums have family round the corner and I don't",
+  "source": "instagram",
+  "pillar": "New town, new friends",
+  "signal": "A small UK account, @the_nesting_space_community_, got 125.5K views (138.5x median) on 16 November with 'when other mums talk about their grandparents having the kids and you have nobody'.",
+  "sourceLink": "https://www.instagram.com/reel/Df0KZjURilC",
+  "score": 76,
+  "scoreParts": {
+   "trend": 9,
+   "fit": 9,
+   "ease": 9,
+   "money": 2
+  },
+  "why": "Huge outlier on a feeling that's true for her after moving, and it invites local mums to reach out.",
+  "format": "Talking head",
+  "platforms": "TikTok, Reel",
+  "series": "New Town Diaries",
+  "length": "30 to 45 seconds",
+  "hook": "When other mums say 'my mum's having the kids Saturday' and I've just moved somewhere I know nobody.",
+  "hooks": [
+   "Nobody tells you how lonely a new town can be with a baby.",
+   "There's a kind of tired that comes from knowing nobody's coming to give you a break.",
+   "Moving with three kids meant leaving my village behind."
+  ],
+  "beats": [
+   {
+    "t": "0-3s",
+    "text": "Straight to camera on the sofa, hook on screen."
+   },
+   {
+    "t": "3-18s",
+    "text": "What she left behind, honest and without blame."
+   },
+   {
+    "t": "18-30s",
+    "text": "How she's building a new village: pram walks, the coffee, saying yes."
+   },
+   {
+    "t": "30-40s",
+    "text": "Invite: any Kent mums in the same boat, say hi."
+   }
+  ],
+  "onscreen": "When other mums have family round the corner and I've just moved here",
+  "caption": "If you're building your village from scratch too, I see you. Say hi below.\n\nIf any of this feels like you, please talk to your GP or health visitor, or the PANDAS Foundation. You're not on your own.\n\n#newtowndiaries #mumfriends #kentmums #ukmum #mumofthree",
+  "variations": [
+   "Follow up: the first time someone offered to help.",
+   "Carousel: five ways I'm building a village in a new town."
+  ],
+  "money": [
+   "Low direct money; builds a local audience for future local collabs"
+  ],
+  "needs": "Name the county only, never the street or school. Keep it hopeful.",
+  "status": "new",
+  "createdAt": "2026-11-30T09:00:00Z",
+  "runId": "2026-11-30"
+ },
+ {
+  "id": "2026-11-30-road-to-the-test-first-drive-on-my-own",
+  "title": "Road to the Test: the first place I'll drive on my own",
+  "source": "own",
+  "pillar": "Learning to drive",
+  "signal": "Next Road to the Test episode after the mock test. About nine weeks to her February test, and driving freedom ties straight into identity: being able to go places just for her.",
+  "sourceLink": "",
+  "score": 66,
+  "scoreParts": {
+   "trend": 5,
+   "fit": 9,
+   "ease": 9,
+   "money": 3
+  },
+  "why": "Gives the driving series a hopeful, identity angle rather than another progress report.",
+  "format": "Series episode",
+  "platforms": "TikTok, Reel",
+  "series": "Road to the Test",
+  "length": "20 to 30 seconds",
+  "hook": "When I pass my test, the first place I'm driving on my own is...",
+  "hooks": [
+   "Things I'll do the day I pass my driving test.",
+   "Learning to drive with three kids is about one thing: freedom.",
+   "My passing day plans, and none of them involve the school run."
+  ],
+  "beats": [
+   {
+    "t": "0-3s",
+    "text": "Parked, engine off, L plates visible, number plate out of shot, hook."
+   },
+   {
+    "t": "3-15s",
+    "text": "Her list: a solo coffee, a drive with music up, a beach day."
+   },
+   {
+    "t": "15-25s",
+    "text": "Why it matters for who she is, not just for lifts."
+   },
+   {
+    "t": "25-30s",
+    "text": "'Nine weeks to go. Follow to see if I make it.'"
+   }
+  ],
+  "onscreen": "Road to the Test: my first solo drive will be...",
+  "caption": "Nine weeks to go. Holding onto this list for every stalled hill start.\n\n#learningtodrive #roadtothetest #drivingtest #ukmum #mumofthree",
+  "variations": [
+   "Ask followers where she should drive first.",
+   "Tim reveals where he thinks she'll go first."
+  ],
+  "money": [
+   "Later: driving apps, car and insurance brands"
+  ],
+  "needs": "Never film while driving. Hide number plates and any home details.",
+  "status": "new",
+  "createdAt": "2026-11-30T09:00:00Z",
+  "runId": "2026-11-30"
  }
 ]
