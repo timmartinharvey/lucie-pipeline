@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-28",
+    "runId": "2026-12-28",
+    "createdAt": "2026-12-28T18:55:05Z",
+    "ideasAdded": 10,
+    "summary": "Added 10 new ideas. Top picks: 'Do I look like a mum who's got it together? Pram walk check' (88); 'Get dressed with me: the jeans I'm finally letting go of' (86); 'I got an hour alone in the house and forgot how to be a person' (86). Timely: the 2027 ins and outs list should go up between 30 December and 3 January, and the New Town Diaries brew episode suits Brew Monday on 18 January.",
+    "sources": [
+      "Idea pipeline: 119 existing ideas read (5 parked, 1 shortlisted: contact nap self care, 1 published: Postpartum Diaries month 7)",
+      "Inbox: 0 unprocessed items",
+      "vidIQ: used, 5 calls and 25 credits (95 before, 70 left). 4 outlier searches (motherhood identity, honest postpartum check in, mum mental load, first time doing something for myself) and 1 UK keyword check (postpartum, about 14,700 monthly UK searches on YouTube)",
+      "WebSearch: 5 searches (motherhood identity trends, UK maternal mental health news, January 2027 dates, 2027 ins and outs trends, CQC maternity survey 2026). Little new from December was found, so outliers did most of the work",
+      "WebFetch: awarenessdays.com could not be opened from this environment, so the Brew Monday date comes from search results only"
+    ]
+  },
+  {
     "date": "2026-12-21",
     "runId": "2026-12-21",
     "createdAt": "2026-12-21T19:00:00Z",

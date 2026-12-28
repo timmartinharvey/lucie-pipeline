@@ -6752,5 +6752,626 @@
     "status": "new",
     "createdAt": "2026-12-21T19:00:00Z",
     "runId": "2026-12-21"
+  },
+  {
+    "id": "2026-12-28-ins-and-outs-2027-mum-edition",
+    "title": "My ins and outs for 2027, mum of three edition",
+    "source": "seasonal",
+    "pillar": "Who I am now",
+    "signal": "Ins and outs lists are a familiar New Year format. No numbers were found for this year's version, so the trend score rests on timing: it is at its best from 30 December to about 3 January.",
+    "sourceLink": "",
+    "score": 79,
+    "scoreParts": {
+      "trend": 8,
+      "fit": 9,
+      "ease": 10,
+      "money": 4
+    },
+    "why": "The fastest idea in this batch. It shows her humour and opinions without a big serious New Year speech, and invites people to comment their own.",
+    "format": "Carousel or text over one clip",
+    "platforms": "Instagram carousel, TikTok photo post",
+    "series": "",
+    "length": "6 slides, or a 15 second clip",
+    "hook": "My ins and outs for 2027. Mum of three edition.",
+    "hooks": [
+      "Out for 2027: saying 'I'm fine' when I'm clearly not.",
+      "In for 2027: being in the photo.",
+      "I'm not making resolutions, I'm making a list of things I'm done with."
+    ],
+    "beats": [
+      {
+        "t": "Slide 1",
+        "text": "A relaxed selfie or mirror photo with the title across it."
+      },
+      {
+        "t": "Slide 2",
+        "text": "IN: being in the photos, getting dressed for nobody, saying yes to the coffee."
+      },
+      {
+        "t": "Slide 3",
+        "text": "OUT: apologising for the state of the house, saving the nice perfume, 'I'm fine'."
+      },
+      {
+        "t": "Slide 4",
+        "text": "IN: leaving the washing, asking for help before I'm cross about it."
+      },
+      {
+        "t": "Slide 5",
+        "text": "OUT: comparing my Tuesday to someone else's best day."
+      },
+      {
+        "t": "Slide 6",
+        "text": "'What's going on your list?' over a pram walk photo from behind."
+      }
+    ],
+    "onscreen": "INS and OUTS 2027, mum of three edition",
+    "caption": "Ins and outs for 2027. No resolutions, just a list of things I'm done with and a few I'd like more of. What's first on yours?\n\n#insandouts #2027 #mumofthree #ukmum #mumlife",
+    "variations": [
+      "Tim writes my ins and outs for me and I react.",
+      "A halfway check in July: which ones did I stick to?"
+    ],
+    "money": [
+      "Trust building, no direct sale",
+      "Later: Amazon storefront link for the perfume or an 'in' item, labelled #ad"
+    ],
+    "needs": "Five or six photos from her camera roll. No older children's faces. Swap in her own real ins and outs. Post by 3 January.",
+    "status": "new",
+    "createdAt": "2026-12-28T18:55:05Z",
+    "runId": "2026-12-28"
+  },
+  {
+    "id": "2026-12-28-thought-id-be-me-again-by-now",
+    "title": "I thought I'd feel like me again by now",
+    "source": "instagram",
+    "pillar": "Who I am now",
+    "signal": "vidIQ: UK creator @sophiehannah's 'nobody talks about how hard the second year of motherhood is' reel got 267.5K views (2.1x median, 4 December), and @kelly_boland_irl's '3-4 months postpartum is unhinged' talking head got 43.2K (21.8x, 2 December).",
+    "sourceLink": "https://www.instagram.com/reel/DgiKiKCoslQ",
+    "score": 78,
+    "scoreParts": {
+      "trend": 8,
+      "fit": 10,
+      "ease": 9,
+      "money": 3
+    },
+    "why": "Everyone covers the newborn weeks. The later bit, when people assume you're back to normal, is where Lucie is right now, and small accounts are breaking out by naming their exact stage.",
+    "format": "Talking head",
+    "platforms": "TikTok, Reel",
+    "series": "Becoming Me",
+    "length": "40 to 50 seconds",
+    "hook": "I thought I'd feel like me again by now.",
+    "hooks": [
+      "The newborn bit was hard. Nobody mentioned this bit.",
+      "Everyone thinks I'm back to normal. I'm not even sure what normal is.",
+      "There's no big moment where you get yourself back. I kept waiting for it."
+    ],
+    "beats": [
+      {
+        "t": "0-3s",
+        "text": "Close to camera by a window, no intro, straight into the hook."
+      },
+      {
+        "t": "3-14s",
+        "text": "What she assumed would have happened by now: energy, going out, feeling like herself."
+      },
+      {
+        "t": "14-28s",
+        "text": "What it's really like: one day she feels brilliant, the next she can't pick a top."
+      },
+      {
+        "t": "28-40s",
+        "text": "The turn: maybe she isn't going back, maybe she's getting to know someone new."
+      },
+      {
+        "t": "40-48s",
+        "text": "'So if you're waiting too, come and sit with me.'"
+      }
+    ],
+    "onscreen": "I thought I'd be me again by now",
+    "caption": "Not the newborn bit. The bit after, when everyone thinks you're sorted. Is anyone else still waiting to feel like themselves?\n\n#matrescence #postpartum #mumofthree #ukmum\n\nIf any of this feels like you, please talk to your GP or health visitor, or the PANDAS Foundation. You're not on your own.",
+    "variations": [
+      "Same words as a voiceover on a pram walk.",
+      "A follow up reading out the best comments: when did you feel like you again?"
+    ],
+    "money": [
+      "Trust building, no direct sale"
+    ],
+    "needs": "Tripod and window light. Optional for her, only on a good day. No medical advice. Keep the signpost line last in the caption.",
+    "status": "new",
+    "createdAt": "2026-12-28T18:55:05Z",
+    "runId": "2026-12-28"
+  },
+  {
+    "id": "2026-12-28-versions-of-me-tim-has-met",
+    "title": "The versions of me Tim has met",
+    "source": "instagram",
+    "pillar": "Who I am now",
+    "signal": "vidIQ: @drewbrakey's reel with the text 'my husband has watched motherhood change me a hundred different times' got 73.6K views, 4.5x median, from a 22.6K account (21 December). It is one clip with text over music.",
+    "sourceLink": "https://www.instagram.com/reel/DhI9YPeh_iL",
+    "score": 72,
+    "scoreParts": {
+      "trend": 7,
+      "fit": 9,
+      "ease": 9,
+      "money": 3
+    },
+    "why": "An identity story told through someone who saw it all. Warm and a bit funny, and Tim only has to stand there. Couples send this sort of thing to each other.",
+    "format": "POV text over b-roll",
+    "platforms": "TikTok, Reel",
+    "series": "Becoming Me",
+    "length": "15 to 20 seconds",
+    "hook": "Tim has met about five different versions of me.",
+    "hooks": [
+      "He fell for a girl who slept until 11. She's gone, mate.",
+      "Same man. Five different women. All of them me.",
+      "I keep changing and he keeps putting the kettle on."
+    ],
+    "beats": [
+      {
+        "t": "0-3s",
+        "text": "The two of them from behind or side on, on a walk or in the kitchen. Hook text on screen."
+      },
+      {
+        "t": "3-7s",
+        "text": "Text: 'The one who could be ready for a night out in ten minutes.' Clip of her laughing."
+      },
+      {
+        "t": "7-11s",
+        "text": "Text: 'The one who cried because he bought the wrong bread.' Clip of Tim making tea."
+      },
+      {
+        "t": "11-15s",
+        "text": "Text: 'The one who's learning to drive and doing Pilates in the lounge.' Clip of her on the mat."
+      },
+      {
+        "t": "15-19s",
+        "text": "Both in frame: 'He says this one's his favourite. Correct answer.'"
+      }
+    ],
+    "onscreen": "The versions of me Tim has met",
+    "caption": "He's met every version of me and still makes the tea. Tag the person who's met all of yours.\n\n#motherhood #matrescence #couples #mumofthree #ukmum",
+    "variations": [
+      "Ask Tim on camera to describe each version, no prep.",
+      "The versions of me my kids will remember, voices only."
+    ],
+    "money": [
+      "Later: date night and couples gifting brands, labelled #ad or gifted"
+    ],
+    "needs": "Tim for ten minutes. Swap the examples for true ones they both find funny. No house front in shot.",
+    "status": "new",
+    "createdAt": "2026-12-28T18:55:05Z",
+    "runId": "2026-12-28"
+  },
+  {
+    "id": "2026-12-28-reading-you-my-phone-notes",
+    "title": "Postpartum Diaries: reading you the notes on my phone from the early weeks",
+    "source": "tiktok",
+    "pillar": "Postpartum, honestly",
+    "signal": "vidIQ: @cameron.moss.writing got 221.7K views, 47.6x median, by simply reading her own words about becoming a mum to camera in one shot (12 December). UK identity monologues also stayed strong this month, including @essential.parenting at 80.9K (29.8x).",
+    "sourceLink": "https://www.tiktok.com/@cameron.moss.writing/video/7718487136713985293",
+    "score": 76,
+    "scoreParts": {
+      "trend": 9,
+      "fit": 9,
+      "ease": 9,
+      "money": 2
+    },
+    "why": "Real words from the time beat remembering it later. Reading aloud takes the pressure off performing, and nobody else can have the same notes.",
+    "format": "Diary check-in, reading to camera",
+    "platforms": "TikTok, Reel",
+    "series": "Postpartum Diaries",
+    "length": "45 to 60 seconds",
+    "hook": "These are the real notes on my phone from just after he was born.",
+    "hooks": [
+      "I found what I wrote at 4am in the first few weeks. I'm going to read it to you.",
+      "I'd forgotten I wrote this.",
+      "Some of these are funny. One of them isn't."
+    ],
+    "beats": [
+      {
+        "t": "0-4s",
+        "text": "Phone in hand, sat on the bed, hook to camera."
+      },
+      {
+        "t": "4-16s",
+        "text": "Read a funny one first: a half finished list or a note that makes no sense."
+      },
+      {
+        "t": "16-32s",
+        "text": "Read an honest one slowly. Look up at the camera after it."
+      },
+      {
+        "t": "32-46s",
+        "text": "What she'd say back to the woman who typed it."
+      },
+      {
+        "t": "46-55s",
+        "text": "'Go and look at yours. Tell me what you find.'"
+      }
+    ],
+    "onscreen": "Notes from my phone, early weeks",
+    "caption": "I went looking for a shopping list and found this instead. If you've got notes from those early weeks, go and have a look.\n\n#postpartumdiaries #postpartum #newmum #ukmum\n\nIf any of this feels like you, please talk to your GP or health visitor, or the PANDAS Foundation. You're not on your own.",
+    "variations": [
+      "Text messages I sent Tim in week one, read out loud with his permission.",
+      "Write a new note today and read it out next year."
+    ],
+    "money": [
+      "Trust building, no direct sale"
+    ],
+    "needs": "Needs real notes, texts or voice notes from that time. If there aren't any, skip it, don't make them up. Optional for her. Check no names, addresses or medical details show on the phone. Keep the signpost line last in the caption.",
+    "status": "new",
+    "createdAt": "2026-12-28T18:55:05Z",
+    "runId": "2026-12-28"
+  },
+  {
+    "id": "2026-12-28-jeans-im-letting-go-of",
+    "title": "Get dressed with me: the jeans I'm finally letting go of",
+    "source": "tiktok",
+    "pillar": "Postpartum, honestly",
+    "signal": "vidIQ: UK creator @kaits05's first 'get dressed with me' after birth got 144.4K views (4x median, 22 December), and @nita.dontcare's 'four kids later, I'm done hiding' body acceptance reel got 232.3K (18.8x, 19 December). January is also wardrobe clear out season.",
+    "sourceLink": "https://www.tiktok.com/@kaits05/video/7722224318880451862",
+    "score": 86,
+    "scoreParts": {
+      "trend": 8,
+      "fit": 10,
+      "ease": 8,
+      "money": 8
+    },
+    "why": "Body confidence through something every mum has in her wardrobe. It is about letting go, not shrinking, and it answers January diet noise without mentioning it. The replacement pair is a natural fashion link.",
+    "format": "GRWM chat",
+    "platforms": "TikTok, Reel",
+    "series": "Postpartum Diaries",
+    "length": "50 to 60 seconds",
+    "hook": "I've kept these jeans through three babies. Today they're going.",
+    "hooks": [
+      "I've been keeping clothes for a woman who isn't coming back.",
+      "My wardrobe was making me feel rubbish every morning, so I sorted it.",
+      "These jeans have moved house with me. They're not staying."
+    ],
+    "beats": [
+      {
+        "t": "0-3s",
+        "text": "Holding the old jeans up to camera, hook."
+      },
+      {
+        "t": "3-15s",
+        "text": "Why she kept them and what she wore them for. One good story."
+      },
+      {
+        "t": "15-28s",
+        "text": "Putting them in the bag. A joke, then what it feels like."
+      },
+      {
+        "t": "28-45s",
+        "text": "Getting dressed in something that feels good now, chatting about how it feels."
+      },
+      {
+        "t": "45-55s",
+        "text": "Full outfit in the mirror: 'I dress this body now. She's done a lot.'"
+      }
+    ],
+    "onscreen": "Goodbye jeans. It's not you, it's me.",
+    "caption": "Keeping clothes for the old me was making the new me feel bad every single morning. So they're off to a new home. What are you still hanging on to?\n\n#getdressedwithme #postpartumbody #wardrobeclearout #mumstyle #ukmum",
+    "variations": [
+      "Three outfits I feel good in now, no 'flattering' allowed.",
+      "What I bought with the money from selling the old me's wardrobe."
+    ],
+    "money": [
+      "Awin high street fashion: M&S, Next, John Lewis (label #ad)",
+      "Amazon storefront: basics",
+      "Second hand selling apps UGC",
+      "LTK at 5k"
+    ],
+    "needs": "Mirror and tripod. No sizes said or shown, so cover the labels. No before and after. Film changing cuts off camera. Label any affiliate link #ad.",
+    "status": "new",
+    "createdAt": "2026-12-28T18:55:05Z",
+    "runId": "2026-12-28"
+  },
+  {
+    "id": "2026-12-28-eating-lunch-sitting-down-for-a-week",
+    "title": "I ate lunch sitting down for a week and it changed my mood",
+    "source": "own",
+    "pillar": "Postpartum, honestly",
+    "signal": "Her food pillar has only had one idea so far. January feeds fill with diet content, so a food video about being looked after stands out. No outlier data was found for this exact angle; the nearest is UK creator @nimrxhh's 'even an unrushed shower feels like a reward' vlog at 234.7K views (3.6x median, 14 December).",
+    "sourceLink": "https://www.tiktok.com/@nimrxhh/video/7719229985763921174",
+    "score": 73,
+    "scoreParts": {
+      "trend": 6,
+      "fit": 9,
+      "ease": 8,
+      "money": 6
+    },
+    "why": "Tiny, doable and very relatable. It is about what she eats and how she feels, not what the baby has and not what anything adds up to.",
+    "format": "Mini vlog",
+    "platforms": "TikTok, Reel",
+    "series": "Doing It For Me",
+    "length": "45 to 60 seconds",
+    "hook": "I realised I've eaten lunch standing up since the baby was born.",
+    "hooks": [
+      "My lunch has been other people's crusts for months.",
+      "One rule this week: I eat sitting down, on a plate, like a person.",
+      "This is the least glamorous self care you'll see all January."
+    ],
+    "beats": [
+      {
+        "t": "0-3s",
+        "text": "Eating toast over the sink. Hook in voiceover."
+      },
+      {
+        "t": "3-12s",
+        "text": "The rule: one proper lunch, on a plate, sat down, every day for a week."
+      },
+      {
+        "t": "12-35s",
+        "text": "Quick clips of each lunch with the day on screen. Include the day it went wrong."
+      },
+      {
+        "t": "35-48s",
+        "text": "To camera: what she noticed about her energy and her mood."
+      },
+      {
+        "t": "48-55s",
+        "text": "Sits down, takes a bite, phone face down."
+      }
+    ],
+    "onscreen": "Lunch. Sitting down. Seven days.",
+    "caption": "Seven days of eating lunch on a plate, on a chair, like a grown woman. It's a small thing. It didn't feel small. Are you a stander or a sitter?\n\n#mumlife #whatieat #doingitforme #ukmum",
+    "variations": [
+      "Five lunches I can make one handed that I actually look forward to.",
+      "Week two: a hot cup of tea, finished."
+    ],
+    "money": [
+      "Supermarket and food brand UGC",
+      "Amazon storefront: lunch bowls, insulated mug (label #ad)",
+      "HelloFresh style meal kits later, labelled #ad"
+    ],
+    "needs": "A few seconds of filming a day for a week, then one edit. No calories, portions, 'good' or 'bad' food. If she misses days, change the title to match. Keep the baby's food out of it.",
+    "status": "new",
+    "createdAt": "2026-12-28T18:55:05Z",
+    "runId": "2026-12-28"
+  },
+  {
+    "id": "2026-12-28-do-i-look-like-ive-got-it-together",
+    "title": "Do I look like a mum who's got it together? Pram walk check",
+    "source": "instagram",
+    "pillar": "Real life",
+    "signal": "vidIQ: UK creator @hollymorrisss's pram walk reel asking how well she passes as a 'yummy mummy' got 549.1K views (3.8x median, 12 December). It was handheld, voice only and made in under an hour.",
+    "sourceLink": "https://www.instagram.com/reel/Dg12hj3g_lH",
+    "score": 88,
+    "scoreParts": {
+      "trend": 9,
+      "fit": 9,
+      "ease": 10,
+      "money": 7
+    },
+    "why": "She walks every day with the pram and is funny on camera, so it costs no extra time. Lucie's twist is the points system: she marks herself out of ten, then shows the evidence against.",
+    "format": "Mini vlog, handheld",
+    "platforms": "TikTok, Reel",
+    "series": "",
+    "length": "30 to 40 seconds",
+    "hook": "Right, be honest. From over there, do I look like I've got it together?",
+    "hooks": [
+      "Scoring myself on how together I look today. It starts well.",
+      "The coat says organised. The pocket says otherwise.",
+      "From ten metres away I'm thriving. Come closer."
+    ],
+    "beats": [
+      {
+        "t": "0-3s",
+        "text": "Walking to camera with the pram, arm's length, hook."
+      },
+      {
+        "t": "3-12s",
+        "text": "Points for: nice coat, clean hair, coffee in hand. Counts them out loud."
+      },
+      {
+        "t": "12-24s",
+        "text": "Points off: the odd socks, what's in her pocket, the mystery stain. Show each one close up."
+      },
+      {
+        "t": "24-32s",
+        "text": "Final score, very serious face."
+      },
+      {
+        "t": "32-37s",
+        "text": "Passes another mum's pram, or pretends to: 'She's a nine. I'd love to know her.'"
+      }
+    ],
+    "onscreen": "Got it together check: __/10",
+    "caption": "From across the park I'm a solid eight. Up close it's a different story. Score yourself, be honest.\n\n#pramwalk #mumlife #relatablemum #ukmum #mumoutfit",
+    "variations": [
+      "Same check at the salon door on a Saturday.",
+      "Tim marks me instead, and has to explain his scores."
+    ],
+    "money": [
+      "Awin: coat, boots and knitwear (label #ad)",
+      "Amazon storefront: travel mug, pram accessories (label #ad)",
+      "Outerwear and activewear UGC"
+    ],
+    "needs": "Phone at arm's length, daylight. Film somewhere that isn't her street, no road names or number plates, and post after leaving. Don't film strangers.",
+    "status": "new",
+    "createdAt": "2026-12-28T18:55:05Z",
+    "runId": "2026-12-28"
+  },
+  {
+    "id": "2026-12-28-hour-alone-didnt-know-what-to-do",
+    "title": "I got an hour alone in the house and forgot how to be a person",
+    "source": "tiktok",
+    "pillar": "Real life",
+    "signal": "vidIQ: UK creator @nimrxhh's 'Dad takes the baby out and suddenly I remember I'm a person too' got 234.7K views (3.6x median, 14 December), and @mrchrismcmillan's 'no need to rush, my husband has the kids' salon chair reel got 742.5K (3.3x, 15 December).",
+    "sourceLink": "https://www.tiktok.com/@nimrxhh/video/7719229985763921174",
+    "score": 86,
+    "scoreParts": {
+      "trend": 8,
+      "fit": 10,
+      "ease": 9,
+      "money": 7
+    },
+    "why": "Close to the contact nap self care idea she shortlisted. Most versions show a perfect reset; hers shows the funny truth, that the first fifteen minutes go on standing in the kitchen.",
+    "format": "Mini vlog",
+    "platforms": "TikTok, Reel",
+    "series": "Doing It For Me",
+    "length": "45 to 60 seconds",
+    "hook": "Tim's taken all three out. I've got one hour. I have no idea what to do.",
+    "hooks": [
+      "I've dreamt about an empty house for months. I'm just standing in it.",
+      "It's so quiet I can hear the fridge.",
+      "One hour alone. Watch me waste the first fifteen minutes."
+    ],
+    "beats": [
+      {
+        "t": "0-4s",
+        "text": "Door closes. She stands in the hall, looks at camera. Hook."
+      },
+      {
+        "t": "4-14s",
+        "text": "Clock on screen: 60 minutes. Wanders, picks up a sock, stops herself."
+      },
+      {
+        "t": "14-22s",
+        "text": "45 minutes: 'No. No washing. This is mine.' Puts the basket down."
+      },
+      {
+        "t": "22-42s",
+        "text": "Quick cuts of what she picks: face mask, hot tea, music up, sitting down."
+      },
+      {
+        "t": "42-52s",
+        "text": "Voices at the door. To camera: 'I missed them. Don't tell them that.'"
+      }
+    ],
+    "onscreen": "60 minutes. Nobody needs me.",
+    "caption": "I waited months for an empty house and spent the first fifteen minutes stood in the kitchen. What would you do with an hour?\n\n#metime #mumofthree #doingitforme #ukmum",
+    "variations": [
+      "Same hour, but followers vote on how I spend it.",
+      "Tim's version: what happened on the other side of the door."
+    ],
+    "money": [
+      "Boots and Amazon storefront: face mask, bath and skincare bits (label #ad)",
+      "TikTok Shop beauty once eligible",
+      "Wellbeing and candle brand UGC"
+    ],
+    "needs": "Tim out with the children for an hour. Tripod in two spots. Film the hall from inside, no house front, and voices only for the older two. Label any gifted product.",
+    "status": "new",
+    "createdAt": "2026-12-28T18:55:05Z",
+    "runId": "2026-12-28"
+  },
+  {
+    "id": "2026-12-28-new-town-diaries-come-round-for-a-brew",
+    "title": "New Town Diaries: I've invited a mum round for a brew and I'm not tidying up",
+    "source": "seasonal",
+    "pillar": "New town, new friends",
+    "signal": "Brew Monday, the Samaritans' nudge to get together over a cuppa, is listed for Monday 18 January 2027. It is the natural next step in the series after the first coffee out and her one real friend goal.",
+    "sourceLink": "https://www.awarenessdays.com/events/category/january-awareness-days-and-weeks/",
+    "score": 69,
+    "scoreParts": {
+      "trend": 6,
+      "fit": 9,
+      "ease": 8,
+      "money": 4
+    },
+    "why": "Letting someone see your actual house is the real friendship test. It moves the series on and gives a kinder angle for the week everyone else is posting about Blue Monday.",
+    "format": "Series episode",
+    "platforms": "TikTok, Reel",
+    "series": "New Town Diaries",
+    "length": "45 to 60 seconds",
+    "hook": "I've invited someone round for the first time since we moved. And I'm not tidying up.",
+    "hooks": [
+      "Coffee out is easy. Letting her see my kitchen is another level.",
+      "She's here in ten minutes and there's washing on every chair.",
+      "How do you know you've made a friend? They've seen the state of your house."
+    ],
+    "beats": [
+      {
+        "t": "0-4s",
+        "text": "In the messy kitchen, whispering to camera. Hook."
+      },
+      {
+        "t": "4-14s",
+        "text": "Tour of what she's choosing not to hide. Allowed one quick wipe."
+      },
+      {
+        "t": "14-22s",
+        "text": "Kettle on, two mugs out. Nerves check."
+      },
+      {
+        "t": "22-38s",
+        "text": "After she's gone: what they talked about in general, how it felt."
+      },
+      {
+        "t": "38-50s",
+        "text": "Friend goal update, then 'Who are you putting the kettle on for?'"
+      }
+    ],
+    "onscreen": "New Town Diaries: come round for a brew",
+    "caption": "First person I've had round since we moved here. I didn't tidy. She didn't mind. Put the kettle on for someone this week.\n\n#brewmonday #newtowndiaries #mumfriends #ukmum",
+    "variations": [
+      "Text I sent to invite her, read out with all the overthinking.",
+      "Hosting three mums at once, biscuits only."
+    ],
+    "money": [
+      "Tea, coffee and biscuit brand UGC",
+      "Amazon storefront: mugs (label #ad)"
+    ],
+    "needs": "Film around 15 to 18 January. Ask the other mum first and keep her and her child off camera unless she's happy. No post with an address in shot, no view from the front window.",
+    "status": "new",
+    "createdAt": "2026-12-28T18:55:05Z",
+    "runId": "2026-12-28"
+  },
+  {
+    "id": "2026-12-28-road-to-the-test-things-ive-pushed-home",
+    "title": "Road to the Test: everything I've pushed home on the pram because I can't drive",
+    "source": "own",
+    "pillar": "Learning to drive",
+    "signal": "Her practical test is in February 2027, so January is the countdown. Funny one shot lists are travelling well for tiny UK mum accounts: @kaywiles91's seven second floating text list got 172.8K views, 329x median, from 2.4K followers (6 December).",
+    "sourceLink": "https://www.tiktok.com/@kaywiles91/video/7716287618861780246",
+    "score": 71,
+    "scoreParts": {
+      "trend": 7,
+      "fit": 8,
+      "ease": 9,
+      "money": 4
+    },
+    "why": "The other episodes are about lessons. This one shows why passing matters to her and works for anyone who has never heard of the series.",
+    "format": "POV text over b-roll",
+    "platforms": "TikTok, Reel",
+    "series": "Road to the Test",
+    "length": "12 to 20 seconds",
+    "hook": "Things I've pushed home on a pram because I can't drive yet:",
+    "hooks": [
+      "This pram has done more miles than most cars.",
+      "Reasons I need to pass my test in February, a list.",
+      "My pram is basically a van."
+    ],
+    "beats": [
+      {
+        "t": "0-3s",
+        "text": "Pushing the pram towards camera, overloaded. Hook text."
+      },
+      {
+        "t": "3-12s",
+        "text": "List pops up line by line over the walk: the big shop, a rug, a parcel the size of a child, somebody's scooter."
+      },
+      {
+        "t": "12-16s",
+        "text": "She stops, looks at the pram, looks at camera."
+      },
+      {
+        "t": "16-19s",
+        "text": "Text: 'February. Please.' Pats the pram handle."
+      }
+    ],
+    "onscreen": "Things I've pushed home because I can't drive",
+    "caption": "This pram deserves a retirement party. Not long until my test, so send luck. What's the most ridiculous thing you've got home on a pram?\n\n#roadtothetest #learningtodrive #pramlife #ukmum",
+    "variations": [
+      "Retirement speech for the pram, to post if she passes.",
+      "What my first big shop by car will look like."
+    ],
+    "money": [
+      "Later: pram, learner driver insurance and theory app UGC (label #ad)"
+    ],
+    "needs": "Use true items only. Keep the load safe, with nothing heavy on the handles or near the baby, or film with the pram empty. No street names, plates or house front. No filming in a moving car.",
+    "status": "new",
+    "createdAt": "2026-12-28T18:55:05Z",
+    "runId": "2026-12-28"
   }
 ]
